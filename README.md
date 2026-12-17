@@ -1,0 +1,2 @@
+# RobotSmartCarProject
+Maps a room.
